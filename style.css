@@ -70,3 +70,9 @@ main.doc th{background:var(--bg2)}
 .table-wrap{overflow-x:auto}
 code{background:var(--bg2);padding:1px 5px;border-radius:4px;font-size:.92em}
 .nf{text-align:center;padding:72px 20px}
+
+.shots{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:16px}
+.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shots figcaption,.shots-note{color:var(--muted);font-size:.9rem;margin-top:6px}
+.more-links{margin-top:18px}

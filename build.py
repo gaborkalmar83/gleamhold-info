@@ -31,9 +31,9 @@ def e(s):
     return html.escape(s, quote=True)
 
 
-TITLE = "Gleamhold - 3D Idle Tower Defense Roguelite"
-DESC = ("Gleamhold is a free 3D idle tower defense roguelite for Android: a glowing citadel on a "
-        "floating island, 99 levels and a fair way to remove ads.")
+TITLE = "Gleamhold: 3D Idle Tower Defense Roguelite for Android"
+DESC = ("Gleamhold is a free 3D idle tower defense for Android: 99 levels, an endless 99-wave island, "
+        "build anywhere, live damage numbers and no ads during battle.")
 OG_ALT = "Gleamhold key art: a glowing citadel on a floating low-poly island with turrets firing at a line of enemies"
 
 FAQ = [
@@ -53,6 +53,13 @@ FAQ = [
     ("Can I pay to skip levels or win?",
      "No level is locked behind a timer or a payment. Gems buy convenience and cosmetics, not exclusive power, and the "
      "difficulty loop of easy, easy, medium and hard is the same for everyone."),
+    ("What is Endless Isles?",
+     "Endless Isles is a single huge island, about five times the size of a normal map, with four lanes and 99 "
+     "waves. A boss arrives on waves 33, 66 and 99. You can place turrets on any free ground there with no "
+     "placement fee, up to 40 extra turrets, and you earn coins for every wave you clear. It opens after you clear "
+     "level 10."),
+    ("How many rounds does a level have?",
+     "Easy levels have 7 rounds, medium levels 8, hard levels 9 and boss levels 10, with the boss in the last round."),
     ("Is the art made by AI?",
      "Yes. The art in Gleamhold, in the store listing and on this website is AI-generated, then edited by us. The "
      "music and sound effects are original and generated. Nothing in the game talks to an AI service while you play."),
@@ -63,6 +70,15 @@ FAQ = [
 ]
 
 FEATURES = [
+    ("00", "Endless Isles: 99 waves on a huge island",
+     "One island about five times the size of a normal map, four lanes that open up as the waves climb, and a boss "
+     "on waves 33, 66 and 99. Build anywhere on free ground, no placement fee, and earn coins for every wave."),
+    ("00", "See what every upgrade does",
+     "Each turret shows its tier and damage per second above it, with a pop when an upgrade or perk makes it "
+     "stronger. The turret sheet shows the real numbers, permanent upgrades and perks included."),
+    ("00", "Build anywhere",
+     "Tap free ground to place a turret off the pads for 100 gold extra on normal levels (up to 8), and for free on "
+     "Endless Isles."),
     ("01", "A 3D diorama you can read at a glance",
      "A citadel in the middle of a floating low-poly island, turret slots on the tiles, and enemies that arrive "
      "along several paths with proper walk, attack and death animations."),
@@ -81,6 +97,8 @@ FEATURES = [
      "Your progress lives on your phone. No sign-up, no server of ours, and a short privacy policy that says exactly "
      "what the ads library does."),
 ]
+
+FEATURES = [(f"{i + 1:02d}", h, t) for i, (_, h, t) in enumerate(FEATURES)]
 
 MORE = [
     ("tankageddon", "Tankageddon - offline tank shooter"),
@@ -155,6 +173,8 @@ def header(prefix=""):
 <nav aria-label="Page sections"><ul>
 <li><a href="{prefix}./#features">Features</a></li>
 <li><a href="{prefix}./#screenshots">Screenshots</a></li>
+<li><a href="{prefix}endless-isles.html">Endless Isles</a></li>
+<li><a href="{prefix}how-to-play.html">How to play</a></li>
 <li><a href="{prefix}./#faq">FAQ</a></li>
 <li><a href="{prefix}privacy-policy.html">Privacy</a></li>
 </ul></nav>
@@ -256,13 +276,20 @@ def index():
 <div class="grid">
 {feats}
 </div>
+<p class="more-links">Read more: <a href="endless-isles.html">Endless Isles, the 99-wave island</a> &middot; <a href="how-to-play.html">How to play Gleamhold</a></p>
 </div>
 </section>
 
 <section id="screenshots" class="band" aria-labelledby="shots-h">
 <div class="wrap">
 <h2 id="shots-h">Screenshots</h2>
-<p class="shots-empty">Screenshots from the Android build will be added here once the game is ready for testers. We will not show mock-ups as if they were the game.</p>
+<div class="shots">
+<figure><img src="img/screenshots/battle.webp" width="320" height="640" loading="lazy" alt="Gleamhold battle: turrets on a floating island firing at enemies marching along a stone path toward the citadel"><figcaption>Battle</figcaption></figure>
+<figure><img src="img/screenshots/build.webp" width="320" height="640" loading="lazy" alt="Gleamhold build sheet: choosing a turret type for a build pad"><figcaption>Build</figcaption></figure>
+<figure><img src="img/screenshots/upgrades.webp" width="320" height="640" loading="lazy" alt="Gleamhold upgrades screen with permanent upgrades bought with coins"><figcaption>Upgrades</figcaption></figure>
+<figure><img src="img/screenshots/defend.webp" width="320" height="640" loading="lazy" alt="Gleamhold wave in progress with several turret types defending the citadel"><figcaption>Defend</figcaption></figure>
+</div>
+<p class="shots-note">Real screenshots from the Android build. The in-game look may change before release.</p>
 </div>
 </section>
 
@@ -406,6 +433,48 @@ DELETE = f"""<p><em>Last updated: {TODAY}.</em></p>
 """
 
 
+ENDLESS = f"""<p class="lead">Endless Isles is the long-run mode of {NAME}: one huge island, four lanes into the citadel and 99 waves. It is built for people who like to plan a defence that has to last.</p>
+<h2>How it works</h2>
+<ul>
+<li><strong>A huge island.</strong> The map is about five times the size of a normal level map. Four winding lanes start in the four corners and meet at the citadel in the middle.</li>
+<li><strong>Lanes open up.</strong> The first waves use a single lane. More lanes join as the waves climb, and from wave 36 on enemies can come from all four corners.</li>
+<li><strong>99 waves, three bosses.</strong> A boss arrives on waves 33, 66 and 99. Each wave is as hard as one round of the matching level, so the difficulty keeps climbing the whole way.</li>
+<li><strong>Build anywhere, no fee.</strong> On normal levels a turret off the pads costs 100 gold extra. On Endless Isles it costs nothing extra: tap any free ground and build, up to 40 turrets on top of the pads. Pinch to zoom in for precise placement.</li>
+<li><strong>Coins for every wave.</strong> Win or lose, you earn coins for each wave you cleared, and the game keeps your best wave. A full clear also pays gems.</li>
+<li><strong>Unlock.</strong> Endless Isles opens on the world map once you have cleared level 10.</li>
+</ul>
+<h2>Tips for a long run</h2>
+<ul>
+<li>Cover the lane that opens first, then add turrets near the citadel where all four lanes meet.</li>
+<li>Mix damage types: single-target turrets for bosses, splash and slow towers for the crowds, and a beacon or two to boost the rest.</li>
+<li>Keep gold for the boss waves. The bosses on waves 33 and 66 are the first real checks.</li>
+<li>Your permanent upgrades from the normal levels carry over, so every upgrade you buy makes a longer run possible.</li>
+</ul>
+<p>New to the game? Start with <a href="how-to-play.html">how to play</a>. Gleamhold is not on Google Play yet; this page will show the Play button when the listing is live.</p>
+"""
+
+GUIDE = f"""<p class="lead">{NAME} is an idle tower defense: turrets fire on their own, and your job is to decide what to build, what to upgrade and which perk to take. This is the short version of how a run works.</p>
+<h2>The goal</h2>
+<p>Keep the citadel standing until the last wave is cleared. Enemies follow the stone paths toward it and damage it when they get through. Levels have 7 rounds on easy, 8 on medium, 9 on hard and 10 on boss levels, with the boss in the last round.</p>
+<h2>Build and upgrade</h2>
+<ul>
+<li>Tap a pad to open the build sheet. You start with the Bolt tower and unlock more turret types as you clear levels: cannon, frost spire, tesla, flame, mortar, prism, spore, rail and beacon.</li>
+<li>Every turret has three tiers. Upgrading costs gold and shows the new damage per second before you pay.</li>
+<li>Each turret shows its tier and damage per second above it, so you can see what an upgrade or a perk really did.</li>
+<li>Tap free ground to build off the pads for 100 gold extra on normal levels.</li>
+</ul>
+<h2>Perks between waves</h2>
+<p>After some waves you pick one of three perks. They shape the run: more damage, faster fire, bonus gold or a safety net for the citadel. A free reroll is offered through an optional rewarded video, and gems can buy a reroll as well.</p>
+<h2>Permanent upgrades and offline coins</h2>
+<p>Coins from levels and from your offline earnings buy permanent upgrades: damage, fire rate, range, critical hits, citadel health, starting gold and more. They apply to every run. Close the app and the citadel keeps earning coins up to a cap, which you collect when you return.</p>
+<h2>Spells and speed</h2>
+<p>Two spells help in tight moments: Meteor and Freeze, each with a cooldown that gems can skip. Use 1x or 2x speed to move faster through easy waves.</p>
+<h2>Gems and ads</h2>
+<p>Gems buy convenience: a revive without an ad, an instant spell recharge, a perk reroll or a coin cache. They never buy exclusive power. Ads never appear during a level, and no level is behind a timer or a payment.</p>
+<p>Looking for a bigger challenge? Try <a href="endless-isles.html">Endless Isles</a>.</p>
+"""
+
+
 def page404():
     return (head("Page not found - Gleamhold", "This page does not exist. Go to the Gleamhold home page.", "/404.html",
                  robots='<meta name="robots" content="noindex">\n', og_image=False)
@@ -414,7 +483,7 @@ def page404():
 
 
 def sitemap():
-    urls = ["", "privacy-policy.html", "delete-data.html"]
+    urls = ["", "endless-isles.html", "how-to-play.html", "privacy-policy.html", "delete-data.html"]
     items = "\n".join(f"  <url>\n    <loc>{SITE}/{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n  </url>" for u in urls)
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + items + "\n</urlset>\n"
 
@@ -429,6 +498,14 @@ write("privacy-policy.html", doc_page(
     "Privacy Policy - Gleamhold",
     "Privacy policy for Gleamhold: ads by Google AdMob with consent, purchases through Google Play, game data on your device, AI-generated art.",
     "/privacy-policy.html", "Privacy Policy - Gleamhold", PRIVACY))
+write("endless-isles.html", doc_page(
+    "Endless Isles: 99-wave tower defense island - Gleamhold",
+    "Endless Isles is Gleamhold's huge island mode: four lanes, 99 waves, bosses on waves 33, 66 and 99, and free turret placement anywhere.",
+    "/endless-isles.html", "Endless Isles: 99 waves on a huge island", ENDLESS))
+write("how-to-play.html", doc_page(
+    "How to play Gleamhold: idle tower defense guide",
+    "How to play Gleamhold: build and upgrade turrets, draft perks, buy permanent upgrades and earn offline coins in this 3D idle tower defense.",
+    "/how-to-play.html", "How to play Gleamhold", GUIDE))
 write("delete-data.html", doc_page(
     "Delete your data - Gleamhold",
     "How to delete your Gleamhold data: it stays on your device, uninstalling removes it, and how to withdraw ad consent or reset your advertising ID.",
