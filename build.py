@@ -58,6 +58,13 @@ FAQ = [
      "waves. A boss arrives on waves 33, 66 and 99. You can place turrets on any free ground there with no "
      "placement fee, up to 40 extra turrets, and you earn coins for every wave you clear. It opens after you clear "
      "level 10."),
+    ("What is Endless Crossing?",
+     "Endless Crossing is a second 99-wave map, about twice the size of a normal level, with three lanes. The same "
+     "rules as Endless Isles apply: boss waves at 33, 66 and 99, free placement on open ground up to 24 extra "
+     "turrets, and coins for every wave. It opens after you clear level 20."),
+    ("Does Gleamhold have leaderboards and achievements?",
+     "Yes, through Google Play Games services: leaderboards for your best wave on each endless map and your total "
+     "stars, and 8 achievements. Signing in is optional; the game works the same without it."),
     ("How many rounds does a level have?",
      "Easy levels have 7 rounds, medium levels 8, hard levels 9 and boss levels 10, with the boss in the last round."),
     ("Is the art made by AI?",
@@ -73,6 +80,9 @@ FEATURES = [
     ("00", "Endless Isles: 99 waves on a huge island",
      "One island about five times the size of a normal map, four lanes that open up as the waves climb, and a boss "
      "on waves 33, 66 and 99. Build anywhere on free ground, no placement fee, and earn coins for every wave."),
+    ("00", "Endless Crossing and Play Games",
+     "A second 99-wave map with three lanes, plus Google Play Games leaderboards and 8 achievements. Signing in is "
+     "optional."),
     ("00", "See what every upgrade does",
      "Each turret shows its tier and damage per second above it, with a pop when an upgrade or perk makes it "
      "stronger. The turret sheet shows the real numbers, permanent upgrades and perks included."),
@@ -364,6 +374,9 @@ PRIVACY = f"""<p><em>Last updated: {TODAY}. Applies to {NAME} for Android (packa
 
 <h3>Purchases</h3>
 <p>Remove ads, Premium, the starter pack and gem packs are bought through Google Play Billing. Google processes the payment and holds your purchase history; we receive only a confirmation that a purchase exists so the game can unlock it and restore it on a new device. We never see your card or account details. Google Play's privacy policy applies to the purchase.</p>
+
+<h3>Google Play Games (leaderboards and achievements)</h3>
+<p>From version 0.3.1 the game can sign you in to Google Play Games services to show leaderboards and achievements. The sign-in is run by Google and you can decline it; the game then works as before and sends nothing to Play Games. If you sign in, the game sends Google your best wave on Endless Isles and Endless Crossing, your total number of stars and the achievements you earn. Google processes this together with your Play Games profile (player ID and display name) under Google's privacy policy. We do not receive your profile or your scores on any server of our own. You can manage or delete your Play Games data in the Play Games app and in your Google account.</p>
 
 <h3>Rating prompt</h3>
 <p>The game may rarely ask you to rate it using Google Play's own in-app review dialog. Google runs that dialog; the game is not told what you answered.</p>
