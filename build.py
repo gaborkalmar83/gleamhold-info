@@ -20,6 +20,7 @@ NAME = "Gleamhold"
 PKG = "com.kalmarium.gleamhold"
 EMAIL = "kalmariumservices@gmail.com"
 TODAY = "2026-12-08"
+APPSTORE = "https://apps.apple.com/app/id6844777391"
 PLAY_BASE = "https://play.google.com/store/apps/details?id=" + PKG
 
 
@@ -42,8 +43,8 @@ FAQ = [
      "and optional rewarded videos that you start yourself. Optional one-time purchases remove the ads or add extras, "
      "and gem packs are available for convenience and cosmetics. There is no subscription and no battle pass."),
     ("Where can I get it?",
-     "Gleamhold is on Google Play for Android. An iPhone version is being prepared for the App "
-     "Store and is not available yet.") if LIVE else
+     "Gleamhold is on Google Play for Android and on the App Store for iPhone. Progress is saved "
+     "on each device and does not sync between them.") if LIVE else
     ("When is it out?",
      "Gleamhold is in development and is not on Google Play yet. This page will show the Google Play button when "
      "the listing is live. An iPhone version may follow after the Android version has been tested."),
@@ -204,7 +205,7 @@ def footer(prefix=""):
 <div class="wrap">
 <p>{NAME} is published by Kalmarium Services B.V., the Netherlands. Contact: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 <p><a href="{prefix}privacy-policy.html">Privacy policy</a> &middot; <a href="{prefix}delete-data.html">Delete your data</a> &middot; <a href="https://apps.kalmarium.com/?utm_source=gleamhold&amp;utm_medium=footer">All Kalmarium apps</a></p>
-<p>Art on this page and in the game is AI-generated. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+<p>Art on this page and in the game is AI-generated. Google Play and the Google Play logo are trademarks of Google LLC. Apple and the App Store are trademarks of Apple Inc.</p>
 <h2>More from Kalmarium</h2>
 <ul>
 {more}
@@ -222,7 +223,10 @@ def play_button(medium, size=""):
         lazy = "" if medium == "hero" else ' loading="lazy"'
         return (f'<a class="badge" href="{e(play(medium))}" aria-label="Get it on Google Play: {NAME}" rel="noopener">'
                 f'<img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" '
-                f'style="width:200px;height:auto"{lazy}></a>')
+                f'style="width:200px;height:auto"{lazy}></a>'
+                f'<a class="badge badge-apple" href="{e(APPSTORE)}" aria-label="Download on the App Store: {NAME}" rel="noopener">'
+                f'<img src="img/app-store-badge.svg" alt="Download on the App Store" width="120" height="40" '
+                f'style="width:auto;height:60px"{lazy}></a>')
     return (f'<a class="btn soon" href="{e(play(medium))}" aria-label="Coming soon to Google Play: {NAME}" '
             f'rel="noopener">Coming soon to Google Play</a>')
 
