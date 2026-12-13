@@ -41,6 +41,9 @@ FAQ = [
      "Yes. It is free to play with ads from Google AdMob: a banner on menus and end screens, never during a level, "
      "and optional rewarded videos that you start yourself. Optional one-time purchases remove the ads or add extras, "
      "and gem packs are available for convenience and cosmetics. There is no subscription and no battle pass."),
+    ("Where can I get it?",
+     "Gleamhold is on Google Play for Android. An iPhone version is being prepared for the App "
+     "Store and is not available yet.") if LIVE else
     ("When is it out?",
      "Gleamhold is in development and is not on Google Play yet. This page will show the Google Play button when "
      "the listing is live. An iPhone version may follow after the Android version has been tested."),
@@ -258,12 +261,12 @@ def index():
 <section class="hero" aria-labelledby="top-h">
 <div class="wrap">
 <div>
-<p class="eyebrow">Android game, coming soon</p>
+<p class="eyebrow">{"Android game" if LIVE else "Android game, coming soon"}</p>
 <h1 id="top-h">Gleamhold: a 3D <em>idle tower defense</em> roguelite on a floating island</h1>
 <p class="lead">Hold the light as the dark rises. Build turrets around a glowing citadel, watch fully animated enemies march in along several paths, and grow stronger run after run. Free to play, with ads that never interrupt a level.</p>
 <div class="cta">
 {play_button("hero")}
-<small>Not on Google Play yet. The button goes live at launch.</small>
+{"" if LIVE else "<small>Not on Google Play yet. The button goes live at launch.</small>"}
 </div>
 <ul class="chips" aria-label="At a glance">
 <li>99 levels, 10 worlds</li>
@@ -282,7 +285,7 @@ def index():
 <section id="features" aria-labelledby="features-h">
 <div class="wrap">
 <h2 id="features-h">What Gleamhold is built around</h2>
-<p class="lead">Gleamhold is still in development. This is what the game is designed to do.</p>
+<p class="lead">{"This is what the game does." if LIVE else "Gleamhold is still in development. This is what the game is designed to do."}</p>
 <div class="grid">
 {feats}
 </div>
@@ -299,7 +302,7 @@ def index():
 <figure><img src="img/screenshots/upgrades.webp" width="320" height="640" loading="lazy" alt="Gleamhold upgrades screen with permanent upgrades bought with coins"><figcaption>Upgrades</figcaption></figure>
 <figure><img src="img/screenshots/defend.webp" width="320" height="640" loading="lazy" alt="Gleamhold wave in progress with several turret types defending the citadel"><figcaption>Defend</figcaption></figure>
 </div>
-<p class="shots-note">Real screenshots from the Android build. The in-game look may change before release.</p>
+<p class="shots-note">{"Real screenshots from the Android game." if LIVE else "Real screenshots from the Android build. The in-game look may change before release."}</p>
 </div>
 </section>
 
@@ -463,7 +466,7 @@ ENDLESS = f"""<p class="lead">Endless Isles is the long-run mode of {NAME}: one 
 <li>Keep gold for the boss waves. The bosses on waves 33 and 66 are the first real checks.</li>
 <li>Your permanent upgrades from the normal levels carry over, so every upgrade you buy makes a longer run possible.</li>
 </ul>
-<p>New to the game? Start with <a href="how-to-play.html">how to play</a>. Gleamhold is not on Google Play yet; this page will show the Play button when the listing is live.</p>
+<p>New to the game? Start with <a href="how-to-play.html">how to play</a>. {"Gleamhold is on Google Play." if LIVE else "Gleamhold is not on Google Play yet; this page will show the Play button when the listing is live."}</p>
 """
 
 GUIDE = f"""<p class="lead">{NAME} is an idle tower defense: turrets fire on their own, and your job is to decide what to build, what to upgrade and which perk to take. This is the short version of how a run works.</p>
