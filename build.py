@@ -509,7 +509,14 @@ def sitemap():
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + items + "\n</urlset>\n"
 
 
+# promo video
+PROMO = '<!-- promo-video --><section class="promo-video" itemscope itemtype="https://schema.org/VideoObject" style="max-width:46rem;margin:2rem auto;padding:0 1rem;box-sizing:border-box;min-width:0"><meta itemprop="name" content="Gleamhold: Hold the light as the dark rises"><meta itemprop="description" content="Gleamhold is a 3D idle tower defense on floating low-poly islands. A glowing citadel sits in the middle, enemies march in along several paths, and your turrets fire on their own. You decide what to build and upgrade, pick one of three perks between waves and spend permanent upgrades between runs. There are 99 levels in 10 worlds, each with a boss, and two endless maps with 99 waves where you can build anywhere on free ground. Turrets show their damage per second above them. Ads never appear during a level, and the citadel keeps earning coins, up to a cap, while the app is closed. Some artwork is AI-generated."><meta itemprop="thumbnailUrl" content="https://gleamhold.kalmarium.com/promo.webp"><meta itemprop="contentUrl" content="https://gleamhold.kalmarium.com/promo.mp4"><meta itemprop="uploadDate" content="2027-01-01T12:00:00+01:00"><meta itemprop="duration" content="PT31S"><h2>Watch the video</h2><video controls playsinline preload="none" poster="promo.webp" width="1280" height="720" aria-label="Gleamhold: Hold the light as the dark rises" style="display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#000"><source src="promo.mp4" type="video/mp4"></video></section><!-- /promo-video -->\n'
+PROMO_BEFORE = '<section id="screenshots"'
+
+
 def write(name, text):
+    if name == "index.html" and PROMO not in text:
+        text = text.replace(PROMO_BEFORE, PROMO + PROMO_BEFORE, 1)
     with open(os.path.join(HERE, name), "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
 
