@@ -181,7 +181,7 @@ def header(prefix=""):
     return f"""<header class="top">
 <div class="wrap">
 <div class="brandwrap">
-<a class="brand" href="{prefix}./"><img src="{prefix}img/icon-192.png" width="36" height="36" alt="{NAME} app icon, a golden gem on a teal square"><span>{NAME}</span></a>
+<a class="brand" href="{prefix}./"><img src="{prefix}img/icon-192.png" width="36" height="36" alt="{NAME} app icon, a crystal tower on a floating island"><span>{NAME}</span></a>
 <a class="byline" href="https://apps.kalmarium.com/?utm_source=gleamhold&amp;utm_medium=byline">By Kalmarium Services</a>
 </div>
 <nav aria-label="Page sections"><ul>
