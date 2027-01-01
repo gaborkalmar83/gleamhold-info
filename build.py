@@ -32,8 +32,8 @@ def e(s):
     return html.escape(s, quote=True)
 
 
-TITLE = "Gleamhold: 3D Idle Tower Defense Roguelite for Android"
-DESC = ("Gleamhold is a free 3D idle tower defense for Android: 99 levels, an endless 99-wave island, "
+TITLE = "Gleamhold: 3D Idle Tower Defense Roguelite for Android and iPhone"
+DESC = ("Gleamhold is a free 3D idle tower defense for Android and iPhone: 99 levels, an endless 99-wave island, "
         "build anywhere, live damage numbers and no ads during battle.")
 OG_ALT = "Gleamhold key art: a glowing citadel on a floating low-poly island with turrets firing at a line of enemies"
 
@@ -237,7 +237,7 @@ def index():
         "@graph": [
             {
                 "@type": ["VideoGame", "MobileApplication"], "@id": SITE + "/#app", "name": NAME,
-                "description": ("Gleamhold is a free 3D idle tower defense roguelite for Android. A glowing citadel stands "
+                "description": ("Gleamhold is a free 3D idle tower defense roguelite for Android and iPhone. A glowing citadel stands "
                                 "on a floating low-poly island, turrets fire on their own, and 99 levels in 10 worlds "
                                 "follow an easy, easy, medium, hard loop. Ads by Google AdMob, optional one-time "
                                 "purchases, no account."),
