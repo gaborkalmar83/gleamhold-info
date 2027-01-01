@@ -265,7 +265,7 @@ def index():
 <section class="hero" aria-labelledby="top-h">
 <div class="wrap">
 <div>
-<p class="eyebrow">{"Android game" if LIVE else "Android game, coming soon"}</p>
+<p class="eyebrow">{"Android and iPhone game" if LIVE else "Android game, coming soon"}</p>
 <h1 id="top-h">Gleamhold: a 3D <em>idle tower defense</em> roguelite on a floating island</h1>
 <p class="lead">Hold the light as the dark rises. Build turrets around a glowing citadel, watch fully animated enemies march in along several paths, and grow stronger run after run. Free to play, with ads that never interrupt a level.</p>
 <div class="cta">
