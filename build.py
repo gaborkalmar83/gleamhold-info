@@ -119,7 +119,7 @@ MORE = [
     ("mahjong365", "Mahjong365 - mahjong solitaire with a level every day"),
     ("knowdrop", "Knowdrop - daily trivia quiz"),
     ("lingua", "Lingua Pairs - translation memory game"),
-    ("bilingua", "Bilingua Reader - bilingual EPUB reader"),
+    ("bilingua", "Multilingual Reader - bilingual EPUB reader"),
     ("tutor", "Bilingua Tutor - grammar with an AI tutor"),
     ("netcheck", "Ultimate Network Troubleshooter - Wi-Fi analyzer"),
     ("prep4cert", "Prep 4 Cert - certification exam practice"),
