@@ -301,12 +301,13 @@ def index():
 <div class="wrap">
 <h2 id="shots-h">Screenshots</h2>
 <div class="shots">
-<figure><img src="img/screenshots/battle.webp" width="320" height="640" loading="lazy" alt="Gleamhold battle: turrets on a floating island firing at enemies marching along a stone path toward the citadel"><figcaption>Battle</figcaption></figure>
-<figure><img src="img/screenshots/build.webp" width="320" height="640" loading="lazy" alt="Gleamhold build sheet: choosing a turret type for a build pad"><figcaption>Build</figcaption></figure>
+<figure><img src="img/screenshots/meadow.webp" width="320" height="640" loading="lazy" alt="Turrets guard a stone road to the citadel on a green floating island"><figcaption>Meadow</figcaption></figure>
+<figure><img src="img/screenshots/lava.webp" width="320" height="640" loading="lazy" alt="Turrets and enemies on a burning island in Gleamhold"><figcaption>Burning isles</figcaption></figure>
+<figure><img src="img/screenshots/ice.webp" width="320" height="640" loading="lazy" alt="A snowy island with an icy road around a frozen lake"><figcaption>Ice</figcaption></figure>
+<figure><img src="img/screenshots/perk.webp" width="320" height="640" loading="lazy" alt="Three perk cards to choose from between waves"><figcaption>Perks</figcaption></figure>
 <figure><img src="img/screenshots/upgrades.webp" width="320" height="640" loading="lazy" alt="Gleamhold upgrades screen with permanent upgrades bought with coins"><figcaption>Upgrades</figcaption></figure>
-<figure><img src="img/screenshots/defend.webp" width="320" height="640" loading="lazy" alt="Gleamhold wave in progress with several turret types defending the citadel"><figcaption>Defend</figcaption></figure>
 </div>
-<p class="shots-note">{"Real screenshots from the Android game." if LIVE else "Real screenshots from the Android build. The in-game look may change before release."}</p>
+<p class="shots-note">{"Real screenshots from the game." if LIVE else "Real screenshots from the Android build. The in-game look may change before release."}</p>
 </div>
 </section>
 
@@ -327,7 +328,7 @@ def index():
 <section aria-labelledby="more-h">
 <div class="wrap">
 <h2 id="more-h">Play today</h2>
-<p class="related-app">While you wait for Gleamhold, try <a href="https://tankageddon.kalmarium.com/?utm_source=gleamhold&amp;utm_medium=related">Tankageddon, an offline tank shooter</a> from the same developer.</p>
+<p class="related-app">Like tanks more than towers? Try <a href="https://tankageddon.kalmarium.com/?utm_source=gleamhold&amp;utm_medium=related">Tankageddon, an offline tank shooter</a> from the same developer.</p>
 <div class="cta">{play_button("bottom")}</div>
 </div>
 </section>
